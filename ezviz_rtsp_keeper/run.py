@@ -12,7 +12,7 @@ import socket
 import sys
 import time
 
-from pyezvizapi.hcnetsdk import HcNetSdkLanEndpoint, HcNetSdkPurePythonClient
+from pyezvizapi import HcNetSdkLanEndpoint, HcNetSdkPurePythonClient
 
 OPTIONS_FILE = os.environ.get("OPTIONS_FILE", "/data/options.json")
 RTSP_PORT = 554
